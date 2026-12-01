@@ -1,100 +1,51 @@
 {
-    "last_checked": "2026-11-30T01:52:28.574626",
+    "last_checked": "2026-12-01T04:33:51.231182",
     "courses": {
-        "Mantenimiento Preventivo a Motores Eléctricos (Sábados de 8 a 13)": {
-            "nombre": "Mantenimiento Preventivo a Motores Eléctricos",
-            "horario": "Sábados de 8 a 13",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Electricidad Básica (Sábados de 13 a 18)": {
+        "Electricidad Básica (Sábados de 8 a 13)": {
             "nombre": "Electricidad Básica",
+            "horario": "Sábados de 8 a 13",
+            "estado": "Cerrado",
+            "disponible": false,
+            "enlaces": []
+        },
+        "Instalaciones Eléctricas Residenciales Básicas (Sábados de 13 a 18)": {
+            "nombre": "Instalaciones Eléctricas Residenciales Básicas",
             "horario": "Sábados de 13 a 18",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
         },
-        "Mantenimiento de Equipos de Aire Acondicionado Tipo Minisplit (Sábados de 8 a 13)": {
-            "nombre": "Mantenimiento de Equipos de Aire Acondicionado Tipo Minisplit",
+        "Patronaje de Pantalón de Dama y Cinco Variantes (Sábados de 8 a 13)": {
+            "nombre": "Patronaje de Pantalón de Dama y Cinco Variantes",
             "horario": "Sábados de 8 a 13",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
         },
-        "Reparación de Equipos de Aire Acondicionado Tipo Minisplit (Sábados de 13 a 18)": {
-            "nombre": "Reparación de Equipos de Aire Acondicionado Tipo Minisplit",
-            "horario": "Sábados de 13 a 18",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Manejo del Scanner Automotriz (Sábados de 8 a 13)": {
-            "nombre": "Manejo del Scanner Automotriz",
-            "horario": "Sábados de 8 a 13",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Patronaje Básico de Faldas y Cinco Variantes (Sábados de 8 a 13)": {
-            "nombre": "Patronaje Básico de Faldas y Cinco Variantes",
-            "horario": "Sábados de 8 a 13",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Confección de Camisa para Caballero (Sábados de 13 a 17)": {
-            "nombre": "Confección de Camisa para Caballero",
+        "Conjunto Deportivo para Caballero (Sábados de 13 a 17)": {
+            "nombre": "Conjunto Deportivo para Caballero",
             "horario": "Sábados de 13 a 17",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
         },
-        "Inglés Básico II (Sábados de 8 a 13)": {
-            "nombre": "Inglés Básico II",
-            "horario": "Sábados de 8 a 13",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Inglés Básico II (Sábados de)": {
-            "nombre": "Inglés Básico II",
-            "horario": "Sábados de",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Inglés Preintermedio II (Sábados de 8 a 13)": {
-            "nombre": "Inglés Preintermedio II",
-            "horario": "Sábados de 8 a 13",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Inglés Básico I (Sábados de)": {
+        "Inglés Básico I (Sábados de 8 a 13)": {
             "nombre": "Inglés Básico I",
-            "horario": "Sábados de",
-            "estado": "Cerrado",
-            "disponible": false,
-            "enlaces": []
-        },
-        "Excel Básico (Sábados de 8 a 13)": {
-            "nombre": "Excel Básico",
             "horario": "Sábados de 8 a 13",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
         },
-        "Excel Intermedio (Sábados de)": {
+        "Excel Intermedio (Sábados de 8 a 13)": {
             "nombre": "Excel Intermedio",
-            "horario": "Sábados de",
+            "horario": "Sábados de 8 a 13",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
         },
-        "Paquetería Contable (Sábados de 8 a 13)": {
-            "nombre": "Paquetería Contable",
-            "horario": "Sábados de 8 a 13",
+        "Excel Avanzado (Sábados de 13 a 18)": {
+            "nombre": "Excel Avanzado",
+            "horario": "Sábados de 13 a 18",
             "estado": "Cerrado",
             "disponible": false,
             "enlaces": []
